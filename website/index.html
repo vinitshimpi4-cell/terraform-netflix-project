@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streamflix – Watch TV shows and movies online</title>
+<meta name="description" content="Watch unlimited TV shows and movies. Cancel anytime.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a class="logo" href="#">STREAMFLIX</a>
+    <div class="nav-right">
+      <label class="sr" for="lang" style="position:absolute;left:-9999px">Language</label>
+      <select id="lang"><option>English</option><option>हिन्दी</option><option>मराठी</option></select>
+      <a class="btn" href="#signup">Sign in</a>
+    </div>
+  </nav>
+
+  <div class="hero-body">
+    <h1>Unlimited movies, TV shows and more</h1>
+    <p class="sub">Starts at ₹149. Cancel anytime.</p>
+    <p class="small">Ready to watch? Enter your email to create or restart your membership.</p>
+    <form class="signup" id="signup" novalidate>
+      <input id="email" type="email" placeholder="Email address" autocomplete="email" aria-label="Email address" required>
+      <button class="btn big" type="submit">Get started</button>
+    </form>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<section class="band" aria-labelledby="trend">
+  <h2 id="trend">Trending now</h2>
+  <div class="row">
+    <div class="card c1" data-rank="1">Midnight Harbour</div>
+    <div class="card c2" data-rank="2">The Last Signal</div>
+    <div class="card c3" data-rank="3">Dust &amp; Saffron</div>
+    <div class="card c4" data-rank="4">Greenline</div>
+    <div class="card c5" data-rank="5">Paper Moons</div>
+    <div class="card c6" data-rank="6">Red Monsoon</div>
+    <div class="card c7" data-rank="7">Deep Static</div>
+    <div class="card c8" data-rank="8">Hill Station</div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="why">
+  <h2 id="why">More reasons to join</h2>
+  <div class="reasons">
+    <div class="reason"><h3>Enjoy on your TV</h3><p>Watch on smart TVs, streaming sticks, game consoles and more.</p></div>
+    <div class="reason"><h3>Download to watch offline</h3><p>Save your favourites and always have something to watch.</p></div>
+    <div class="reason"><h3>Watch everywhere</h3><p>Stream on your phone, tablet, laptop and TV with one plan.</p></div>
+    <div class="reason"><h3>Profiles for kids</h3><p>Give children a space made just for them, included with your membership.</p></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="faq">
+  <h2 id="faq" style="text-align:center">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is Streamflix?</summary><p>Streamflix is a streaming service with a wide range of award-winning TV shows, movies and documentaries on thousands of internet-connected devices. Watch as much as you want, whenever you want.</p></details>
+    <details><summary>How much does it cost?</summary><p>Plans start at ₹149 a month. There are no extra costs and no contracts.</p></details>
+    <details><summary>Where can I watch?</summary><p>Anywhere, on any device with a browser or the app. Download titles on your phone or tablet to watch offline.</p></details>
+    <details><summary>How do I cancel?</summary><p>Cancel online in two clicks from your account page. There are no cancellation fees.</p></details>
+  </div>
+  <div class="cta">
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    <a class="btn big" href="#signup">Get started</a>
+  </div>
+</section>
+
+<footer>
+  <p>Questions? Call 000-800-000-0000</p>
+  <ul>
+    <li><a href="#">FAQ</a></li><li><a href="#">Help Centre</a></li>
+    <li><a href="#">Account</a></li><li><a href="#">Terms of Use</a></li>
+    <li><a href="#">Privacy</a></li><li><a href="#">Contact us</a></li>
+  </ul>
+  <p>Demo landing page. Not affiliated with any streaming service.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
